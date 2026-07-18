@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Luxury MC | Premium Store</title>
+    <meta name="description" content="Luxury MC Official Store. Buy premium ranks, keys, and exclusive perks.">
+    
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+
+    <!-- PREMIUM FONTS & ICONS -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Montserrat:wght@300;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- EXTERNAL CSS LINK -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="particles"></div>
+
+    <nav class="navbar">
+        <button class="tab-link active" onclick="openPage('home', this)">Home</button>
+        <button class="tab-link" onclick="openPage('ranks', this)">Exclusive Ranks</button>
+        <button class="tab-link" onclick="openPage('keys', this)">Premium Keys</button>
+    </nav>
+
+    <div id="home" class="page-section active">
+        <header>
+            <img src="server-logo.png" alt="Luxury MC Logo" class="main-server-logo">
+            <h1 class="main-logo">LUXURY MC</h1>
+            <p class="subtitle">THE ELITE GAMING EXPERIENCE</p>
+        </header>
+
+        <div class="about-box glass-card">
+            <h2>Welcome to Elegance</h2>
+            <p>Experience the most premium survival and PvP network. Support the server and unlock exclusive, high-end perks designed for true elites.</p>
+        </div>
+        
+        <div class="server-info-container">
+            <div class="info-box glass-card">
+                <h3>Server Status</h3>
+                <div class="highlight">play.luxurymc.fun</div>
+                <p style="margin: 0; color: #ccc;">Online: <span id="player-count" style="color: #d4af37; font-weight: bold;">Pinging...</span></p>
+            </div>
+            <div class="info-box glass-card">
+                <h3>Community Hub</h3>
+                <div class="highlight">Discord VIPs</div>
+                <p style="margin: 0; color: #ccc;">Online: <span style="color: #d4af37; font-weight: bold;">99+</span></p>
+                <a href="https://discord.gg/WY5wsmQmp" target="_blank" class="discord-btn">Join The Elite</a>
+            </div>
+        </div>
+
+        <!-- PREMIUM FEATURES SECTION -->
+        <div class="features-grid" style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin-top: 50px;">
+            <div class="info-box glass-card" style="max-width: 280px;">
+                <i class="fa-solid fa-bolt" style="color: var(--primary); font-size: 2.5rem; margin-bottom: 15px;"></i>
+                <h3 style="color: var(--primary); margin: 0 0 10px 0;">Instant Delivery</h3>
+                <p style="font-size: 0.9rem; color: #ccc; line-height: 1.5; margin: 0;">Get your ranks and keys instantly in-game right after your ticket is processed.</p>
+            </div>
+            
+            <div class="info-box glass-card" style="max-width: 280px;">
+                <i class="fa-solid fa-shield-halved" style="color: var(--primary); font-size: 2.5rem; margin-bottom: 15px;"></i>
+                <h3 style="color: var(--primary); margin: 0 0 10px 0;">Secure Checkout</h3>
+                <p style="font-size: 0.9rem; color: #ccc; line-height: 1.5; margin: 0;">100% safe and secure payments via verified UPI QR codes and manual verification.</p>
+            </div>
+            
+            <div class="info-box glass-card" style="max-width: 280px;">
+                <i class="fa-solid fa-crown" style="color: var(--primary); font-size: 2.5rem; margin-bottom: 15px;"></i>
+                <h3 style="color: var(--primary); margin: 0 0 10px 0;">Premium Perks</h3>
+                <p style="font-size: 0.9rem; color: #ccc; line-height: 1.5; margin: 0;">Unlock exclusive commands, custom chat tags, and top-tier kits on the server.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- RANKS SECTION -->
+    <div id="ranks" class="page-section">
+        <header><h1 class="section-header">Exclusive Ranks</h1></header>
+        <div class="store-grid">
+            
+            <div class="rank-card glass-card animated-card">
+                <h2 class="rank-title" style="color: #33cc33;">PLUS</h2>
+                <div class="price">₹49</div>
+                <div class="duration">Valid for 30 Days</div>
+                <button class="buy-btn" style="margin-top: auto;" onclick="openPaymentPopup()">Buy Now</button>
+            </div>
+            
+            <div class="rank-card glass-card animated-card">
+                <h2 class="rank-title" style="color: #e91e63;">JADUGAR</h2>
+                <div class="price">₹199</div>
+                <div class="duration">Valid for 30 Days</div>
+                <div class="card-buttons">
+                    <button class="preview-btn" onclick="openModal('jadugar')">Preview</button>
+                    <button class="buy-btn" onclick="openPaymentPopup()">Buy</button>
+                </div>
+            </div>
+            
+            <div class="rank-card glass-card animated-card">
+                <h2 class="rank-title" style="color: #ffcc00;">DEMON</h2>
+                <div class="price">₹399</div>
+                <div class="duration">Valid for 30 Days</div>
+                <div class="card-buttons">
+                    <button class="preview-btn" onclick="openModal('demon')">Preview</button>
+                    <button class="buy-btn" onclick="openPaymentPopup()">Buy</button>
+                </div>
+            </div>
+            
+            <div class="rank-card glass-card animated-card">
+                <h2 class="rank-title" style="color: #00cccc;">VIP</h2>
+                <div class="price">₹699</div>
+                <div class="duration">Valid for 30 Days</div>
+                <div class="card-buttons">
+                    <button class="preview-btn" onclick="openModal('vip')">Preview</button>
+                    <button class="buy-btn" onclick="openPaymentPopup()">Buy</button>
+                </div>
+            </div>
+            
+            <div class="rank-card glass-card animated-card">
+                <h2 class="rank-title" style="color: #3366ff;">LUXURY+</h2>
+                <div class="price">₹999</div>
+                <div class="duration">Valid for 30 Days</div>
+                <div class="card-buttons">
+                    <button class="preview-btn" onclick="openModal('luxury_plus')">Preview</button>
+                    <button class="buy-btn" onclick="openPaymentPopup()">Buy</button>
+                </div>
+            </div>
+            
+            <div class="rank-card glass-card animated-card">
+                <h2 class="rank-title" style="color: #ff1a1a;">GODLIKE</h2>
+                <div class="price">₹1999</div>
+                <div class="duration">Valid for 30 Days</div>
+                <div class="card-buttons">
+                    <button class="preview-btn" onclick="openModal('godlike')">Preview</button>
+                    <button class="buy-btn" onclick="openPaymentPopup()">Buy</button>
+                </div>
+            </div>
+            
+            <div class="rank-card glass-card animated-card">
+                <h2 class="rank-title" style="color: #a6a6a6;">IMMORTAL</h2>
+                <div class="price">₹3999</div>
+                <div class="duration">Valid for 30 Days</div>
+                <div class="card-buttons">
+                    <button class="preview-btn" onclick="openModal('immortal')">Preview</button>
+                    <button class="buy-btn" onclick="openPaymentPopup()">Buy</button>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+
+    <!-- KEYS SECTION -->
+    <div id="keys" class="page-section">
+        <header><h1 class="section-header">Premium Keys</h1></header>
+        <div class="store-grid">
+            
+            <!-- Prime Key -->
+            <div class="rank-card glass-card animated-card">
+                <img src="prime-key.png" alt="Prime Key" class="key-graphic" style="filter: drop-shadow(0 0 20px rgba(25, 118, 210, 0.4));">
+                <h2 class="rank-title" style="color: #1976D2; font-size: 1.4rem;">PRIME CRATE KEY</h2>
+                <div class="price">₹150</div>
+                <div class="card-buttons">
+                    <button class="preview-btn" onclick="openModal('prime_key')">Loot List</button>
+                    <button class="buy-btn" onclick="openPaymentPopup()">Buy</button>
+                </div>
+            </div>
+
+            <!-- Amethyst Key -->
+            <div class="rank-card glass-card animated-card">
+                <img src="amethyst-key.png" alt="Amethyst Key" class="key-graphic" style="filter: drop-shadow(0 0 20px rgba(123, 31, 162, 0.4));">
+                <h2 class="rank-title" style="color: #7B1FA2; font-size: 1.4rem;">AMETHYST CRATE KEY</h2>
+                <div class="price">₹200</div>
+                <div class="card-buttons">
+                    <button class="preview-btn" onclick="openModal('amethyst_key')">Loot List</button>
+                    <button class="buy-btn" onclick="openPaymentPopup()">Buy</button>
+                </div>
+            </div>
+
+            <!-- Crimson Key -->
+            <div class="rank-card glass-card animated-card">
+                <img src="crimson-key.png" alt="Crimson Key" class="key-graphic" style="filter: drop-shadow(0 0 20px rgba(211, 47, 47, 0.4));">
+                <h2 class="rank-title" style="color: #D32F2F; font-size: 1.4rem;">CRIMSON CRATE KEY</h2>
+                <div class="price">₹99</div>
+                <div class="card-buttons">
+                    <button class="preview-btn" onclick="openModal('crimson_key')">Loot List</button>
+                    <button class="buy-btn" onclick="openPaymentPopup()">Buy</button>
+                </div>
+            </div>
+
+            <!-- Luxury Key -->
+            <div class="rank-card glass-card animated-card">
+                <img src="luxury-key.png" alt="Luxury Key" class="key-graphic" style="filter: drop-shadow(0 0 20px rgba(212, 175, 55, 0.4));">
+                <h2 class="rank-title" style="color: #d4af37; font-size: 1.4rem;">LUXURY CRATE KEY</h2>
+                <div class="price">₹130</div>
+                <div class="card-buttons">
+                    <button class="preview-btn" onclick="openModal('luxury_key')">Loot List</button>
+                    <button class="buy-btn" onclick="openPaymentPopup()">Buy</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- UNIVERSAL PREVIEW MODAL -->
+    <div id="kitModal" class="modal">
+        <div class="rank-modal-content glass-card">
+            <span class="close-btn popup-close" onclick="closeModal()"><i class="fa-solid fa-xmark"></i></span>
+            <div class="kit-preview-container">
+                <img id="modal-kit-img" src="" alt="Kit Preview" class="kit-preview-img">
+            </div>
+            <div class="rank-modal-body">
+                <div class="rank-header-row">
+                    <h2 id="modal-title" style="color: #fff;">TITLE</h2>
+                    <h2 id="modal-price" style="color: #b89735;">₹0</h2>
+                </div>
+                
+                <div class="package-subtitle">PACKAGE CONTENTS CHECKLIST</div>
+                
+                <!-- Rank Info -->
+                <div id="modal-rank-info" style="display: none; margin-bottom: 15px;">
+                    <div class="rank-subtext"><i class="fa-solid fa-calendar-days"></i> Rank Duration: 30 Days (Monthly)</div>
+                    <div class="rank-subtext"><i class="fa-solid fa-box-open"></i> Weekly Claimable Kits (Claim every week for a month)</div>
+                </div>
+
+                <!-- Key Warning Note -->
+                <div id="modal-key-note" class="warning-note" style="display: none;">
+                    <span class="icon">⚠️</span> <span id="note-text"></span>
+                </div>
+                
+                <div id="modal-items" class="checklist-container">
+                    <!-- Javascript will inject items here -->
+                </div>
+
+                <button class="buy-now-btn" onclick="openPaymentFromRank()">
+                    <i class="fa-solid fa-basket-shopping" style="margin-right: 8px;"></i> BUY NOW
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- PAYMENT MODAL -->
+    <div id="payment-modal" class="modal">
+        <div class="modal-content glass-card">
+            <span class="close-btn" onclick="closePaymentPopup()">&times;</span>
+            <h2 style="color: #d4af37; margin-top: 0; font-family: 'Cinzel', serif;">Secure Checkout</h2>
+            <img src="qr-code.jpg" alt="UPI QR Code" class="qr-image">
+            <p class="modal-text">1. Scan QR Code using any UPI app.</p>
+            <p class="modal-text">2. Save the transaction screenshot.</p>
+            <p class="modal-text">3. Open a ticket to claim your luxury perks.</p>
+            <a href="https://discord.gg/WY5wsmQmp" target="_blank" class="discord-ticket-btn">Open VIP Ticket</a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
